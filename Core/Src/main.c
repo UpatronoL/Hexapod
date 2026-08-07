@@ -21,11 +21,52 @@
 
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
-
+#include <stdint.h>
 /* USER CODE END Includes */
 
 /* Private typedef -----------------------------------------------------------*/
 /* USER CODE BEGIN PTD */
+
+typedef enum {
+	LEG_FRONT_RIGHT = 0,
+	LEG_FRONT_LEFT,
+	LEG_MIDDLE_RIGHT,
+	LEG_MIDDLE_LEFT,
+	LEG_BACK_RIGHT,
+	LEG_BACK_LEFT,
+	LEG_COUNT = 6
+} LegId;
+
+typedef enum {
+	COXA = 0,
+	FEMUT,
+	TIBIA,
+	JOINT_COUNT = 3
+} JointId;
+
+typedef struct {
+	float x, y, z;
+} Vec3;
+
+typedef struct {
+	float minAngle;
+	float maxAngel;
+	int8_t dir;
+	uint8_t chanel;
+} Joint;
+
+typedef struct {
+	Vec3 tip;
+	Joint joints[JOINT_COUNT];
+} Leg;
+
+typedef struct {
+	float coxaDim;
+	float femurDim;
+	float tibiaDim;
+	Leg Legs[LEG_COUNT];
+	Vec3 bodyPosition;
+} Hex;
 
 /* USER CODE END PTD */
 
