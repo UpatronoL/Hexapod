@@ -11,6 +11,10 @@ Release/
 *.su
 *.cyclo
 
+# clangd compile database (machine-specific absolute paths; regenerate with
+# `bear -- make -C Debug all`)
+compile_commands.json
+
 # Eclipse local state
 .metadata/
 RemoteSystemsTempFiles/
