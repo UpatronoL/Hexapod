@@ -66,6 +66,8 @@ typedef struct {
     float coxaDim;
     float femurDim;
     float tibiaDim;
+    uint8_t addressL;
+    uint8_t addressR;
     Leg Legs[LEG_COUNT];
     Vec3 bodyPosition;
 } Hex;
