@@ -18,6 +18,8 @@
 /* USER CODE END Header */
 /* Includes ------------------------------------------------------------------*/
 #include "main.h"
+#include "stm32g474xx.h"
+#include "stm32g4xx_hal_gpio.h"
 
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
@@ -64,6 +66,8 @@ typedef struct {
     float coxaDim;
     float femurDim;
     float tibiaDim;
+    uint8_t addressL;
+    uint8_t addressR;
     Leg Legs[LEG_COUNT];
     Vec3 bodyPosition;
 } Hex;
